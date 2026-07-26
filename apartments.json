@@ -1,0 +1,97 @@
+[
+    {
+        "id": 3,
+        "name": "2-комнатную квартиру",
+        "address": "г. Минск, просп. Мира, 12",
+        "price": "361",
+        "size": "45",
+        "photo": "https://cdn.realt.by/img/47/7b2e6e26-c947-11f0-a219-0242ac120003",
+        "link": "https://realt.by/rent-flat-for-day/object/3953599/",
+        "votes": 0,
+        "voters": []
+    },
+    {
+        "id": 4,
+        "name": "3-комнатную квартиру",
+        "address": "г. Минск, ул. Братская, 7",
+        "price": "501",
+        "size": "55",
+        "photo": "https://cdn.realt.by/img/47/903be5c6-2c4f-11f1-9c81-0242ac120003",
+        "link": "https://realt.by/rent-flat-for-day/object/4081461/",
+        "votes": 0,
+        "voters": []
+    },
+    {
+        "id": 5,
+        "name": "2-комнатную квартиру",
+        "address": "г. Минск, ул. Азгура, 1/б",
+        "price": "334",
+        "size": "65",
+        "photo": "https://cdn.realt.by/img/47/528d8534-be38-11f0-84b5-0242ac120003",
+        "link": "https://realt.by/rent-flat-for-day/object/3941175/",
+        "votes": 0,
+        "voters": []
+    },
+    {
+        "id": 6,
+        "name": "2-комнатную квартиру",
+        "address": "г. Минск, ул. Белградская, 1",
+        "price": "274",
+        "size": "41",
+        "photo": "https://cdn.realt.by/img/47/4a354e3a-dfcb-11f0-a971-0242ac120003",
+        "link": "https://realt.by/rent-flat-for-day/object/3977735/",
+        "votes": 1,
+        "voters": [
+            460913009716494346
+        ]
+    },
+    {
+        "id": 7,
+        "name": "3-комнатную квартиру",
+        "address": "г. Минск, ул. Романовская Слобода, 24",
+        "price": "347",
+        "size": "72",
+        "photo": "https://cdn.realt.by/img/47/7fabf5ea-6703-11f1-a2f0-0242ac120003",
+        "link": "https://realt.by/rent-flat-for-day/object/4152402/",
+        "votes": 0,
+        "voters": []
+    },
+    {
+        "id": 8,
+        "name": "2-комнатную квартиру",
+        "address": "г. Минск, ул. Савицкого, 35",
+        "price": "361",
+        "size": "56",
+        "photo": "https://cdn.realt.by/img/47/0c96ac5c-e289-11f0-b5be-0242ac120003",
+        "link": "https://realt.by/rent-flat-for-day/object/3989929/",
+        "votes": 2,
+        "voters": [
+            822169288768094270,
+            460913009716494346
+        ]
+    },
+    {
+        "id": 9,
+        "name": "2-комнатную квартиру",
+        "address": "г. Минск, ул. Братская, 4",
+        "price": "241",
+        "size": "57",
+        "photo": "https://cdn.realt.by/img/47/fe574b72-d02e-11f0-aa70-0242ac120003",
+        "link": "https://realt.by/rent-flat-for-day/object/3963719/",
+        "votes": 0,
+        "voters": []
+    },
+    {
+        "id": 10,
+        "name": "Просторный 3-комнатный апартамент в центре",
+        "address": "Минск, Комсомольская улица, 34",
+        "price": "500",
+        "size": "67",
+        "photo": "https://static.sutochno.ru/doc/files/objects/0/791/917/1020x690/632711c27c097.jpg",
+        "link": "https://sutochno.ru/front/searchapp/detail/791917",
+        "votes": 1,
+        "voters": [
+            822169288768094270
+        ]
+    }
+]
